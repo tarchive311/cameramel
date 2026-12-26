@@ -121,8 +121,8 @@ a.pill:hover { background: #44305C; }
 .page { background: var(--red); }
 .page .title { padding: clamp(26px, 5vw, 70px) var(--side) clamp(34px, 5vw, 66px); color: var(--cream); }
 .page .title h1 { font-size: var(--big); font-weight: 800; line-height: 1.12; letter-spacing: var(--tight); word-spacing: var(--word); }
-/* one very long word each: Datenschutzerklärung, конфиденциальности */
-:is(:lang(de), :lang(ru)) .page .title h1, .page:is(:lang(de), :lang(ru)) .title h1 { font-size: clamp(1.4rem, 7.8vw, 5rem); }
+/* one very long word each: Datenschutzerklärung, конфиденциальности, ความเป็นส่วนตัว, プライバシーポリシー */
+:is(:lang(de), :lang(ru), :lang(th), :lang(ja)) .page .title h1, .page:is(:lang(de), :lang(ru), :lang(th), :lang(ja)) .title h1 { font-size: clamp(1.4rem, 7.8vw, 5rem); }
 .page .title p { margin-top: 12px; color: var(--plum); font-weight: 700; }
 .read { padding: clamp(44px, 6vw, 88px) var(--side) clamp(64px, 8vw, 120px); display: grid; gap: clamp(48px, 6vw, 88px); }
 .read section { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 20px clamp(28px, 5vw, 80px); }
