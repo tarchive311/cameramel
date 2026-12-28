@@ -4,7 +4,7 @@
   if (menu) menu.addEventListener('change', () => { try { localStorage.setItem('lang', menu.selectedOptions[0].lang); } catch {} location.href = menu.value; });
   // On a computer the store address needs a country, or everyone gets the American store. On an iPhone the address without one opens the visitor's own store.
   const phone = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  if (phone) for (const a of document.querySelectorAll('a[href^="https://apps.apple.com/"]')) a.href = a.href.replace(/\.com\/[a-z]{2}\//, '.com/');
+  if (phone) for (const a of document.querySelectorAll('a[href^="https://apps.apple.com/"]')) a.href = a.href.replace(/\.com\/[a-z]{2}\//, '.com/').replace(/\?l=.*$/, '');
   if (!stage) return;
 
   const COUNT = 40, BEST = 35, FIRST = 9, SECONDS = 10, root = stage.dataset.root;
