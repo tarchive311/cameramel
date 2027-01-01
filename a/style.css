@@ -156,3 +156,8 @@ a.pill:hover { background: #44305C; }
 
 /* The page that only sends people on to their language */
 .choose .say { justify-content: flex-start; color: var(--cream); font-weight: 800; }
+
+/* The handwritten name (1.1.0): its l stands taller, so the small ones need a little more room */
+.bar .home svg { height: 32px; }
+.foot svg { height: 30px; }
+.open .name { padding-top: 4vh; }
